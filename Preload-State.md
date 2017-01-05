@@ -10,7 +10,7 @@
 
 ## Logic
 
-1. Загружаются звуки [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names)
-2. Загружаются картинки и атласы [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names)
-3. Загружаются Spine анимации [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names)
-4. По завершению загрузки => [Init State](https://github.com/AnotherGames/core-slot/wiki/Init-State)
+1. Загружаются звуки ( [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
+2. Загружаются картинки и атласы ( [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
+3. Загружаются Spine анимации ( [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
+4. По завершению загрузки => ( [Init State](https://github.com/AnotherGames/core-slot/wiki/Init-State) )
