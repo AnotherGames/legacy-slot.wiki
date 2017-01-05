@@ -6,7 +6,7 @@
    * => Desktop => **FullHD**
 2. Отправляем запрос инициализации ( **_Initialise_** )
    * => initData ( **OK** )
-       1. Загрузка картинок для прелоадера ( _Assets Names Spec_ )
+       1. Загрузка картинок для прелоадера ( [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
        2. Записываются начальные значения баланса ( _Balance Spec_ )
        3. Проводим проверку восстановления сессии ( _Session Recovery Spec_ )
        4. Проверяем наличие сохраненных настроек ( _Settings Spec_ )
