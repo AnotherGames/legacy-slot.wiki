@@ -4,6 +4,7 @@
 1. Определение устройства пользователя ( **_checkDevice_** )
    * => Mobile => **HD**
    * => Desktop => **FullHD**
+   * Игра масштабируется в соответствии с размером экрана ( [Screen Spec](https://github.com/AnotherGames/core-slot/wiki/Screen) )
 
 2. Отправляем запрос инициализации ( **_Initialise_** )
    * => initData ( **OK** )
