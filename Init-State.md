@@ -23,4 +23,4 @@
       * Переходим если поддерживается устройством
       * Если устройство "iOS" то используем "iOSHack"
    * => [Main State](https://github.com/AnotherGames/core-slot/wiki/Main-State)
-4. (!!! Возможность перейти с помощью клавиатуры !!!) ( [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard) )
+4. (!!! Возможность перейти с помощью клавиатуры !!!) ( [Keyboard Spec](https://github.com/AnotherGames/core-slot/wiki/Keyboard) )
