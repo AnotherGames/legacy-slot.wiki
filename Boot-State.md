@@ -16,7 +16,7 @@
        5. Инициализируем начальные состояния ( [State Spec](https://github.com/AnotherGames/core-slot/wiki/State) )
    * => error ( **FAIL** )
 
-       1. Выпадает попап HTML, текст: “Connection lost” (!!!посмотреть какие конкретно ерроры выпадают у конкурентов)
+       1. Выпадает попап HTML, текст: “Connection lost” (!!!посмотреть какие конкретно ошибки выпадают у конкурентов)
        2. На попапе есть кнопка “Reload”, при нажатии перезагружается страница (!!! либо iFrame !!!)
 
 3. При загрузке всех необходимых картинок => [Preload State](https://github.com/AnotherGames/core-slot/wiki/Preload-State)
