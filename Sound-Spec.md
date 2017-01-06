@@ -4,26 +4,25 @@
 
    * Воспроизводятся единожды
    * Нарастающая громкость крутки колес за 0.5с
-   * Включение и отключение в настройках ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) ) 
+   * Включение и отключение триггером в настройках ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) ) 
 
 
 ## 2. Музыка:
 
    * Воспроизводится зацикленно
    * В начале громкость нарастает за 3с
-   * При переходе в другое состояние ( [State](https://github.com/AnotherGames/core-slot/wiki/State) ) 
- громкость затухает за 3с
-   * Включение и отключение в настройках ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) )
+   * При переходе в другое состояние ( [State](https://github.com/AnotherGames/core-slot/wiki/State) ) громкость затухает за 3с
+   * Включение и отключение триггером в настройках ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) )
    * При отключении и включении музыки в настройках, продолжает играть с места где была отключена
 
 ## 3. Звук:
 
-   * Управляет общей громкостю игры
+   * Управляет общей громкостью игры
    * Начальная громкость 100, если не была сохранена
    * Громкость регулируется в настройках
    * Включение и отключение кнопкой в "футере":
       * Отключение => ставит громкость на 0
-      * Вклчюение => ставит на громкость которая задана в ползунке настроек ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) ) 
+      * Включение => ставит на громкость которая задана в ползунке настроек ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) ) 
 
    * Включение и отключение кнопкой на экране [Init State](https://github.com/AnotherGames/core-slot/wiki/Init-State):
       * Отключение => ставит громкость на 0
