@@ -24,10 +24,28 @@
 
 ## 4. Поведение на iOS:
 
-   * Portrait:
-   * Landscape:
+<details> 
+  <summary>Landscape: </summary>
+   ![fullscrenLand](https://pp.vk.me/c836529/v836529706/19309/nWMTfKcf-c0.jpg)
+   ![Land](https://pp.vk.me/c836529/v836529706/19312/l7H3j0DsZzQ.jpg)
+</details>
+
+В вертикальном положении всегда остается меню браузера.
+<details> 
+  <summary>Portait: </summary>
+   ![portait](https://pp.vk.me/c836529/v836529706/19300/V57JzghUObc.jpg)
+</details>
 
 ## 5. Поведение на Android:
 
-   * Portrait:
-   * Landscape:
+<details> 
+  <summary>Landscape: </summary>
+   ![fullscrenLand](https://pp.vk.me/c836529/v836529706/192b6/aaj9cG_ZAso.jpg)
+   ![Land](https://pp.vk.me/c836529/v836529706/192c9/skpRW2fOTGY.jpg)
+</details>
+
+<details> 
+  <summary>Portait: </summary>
+   ![fullscrenPortait](https://pp.vk.me/c836529/v836529706/192c0/ZK9xS9zCIQQ.jpg)
+   ![portait](https://pp.vk.me/c836529/v836529706/192d3/CZoqppcx53A.jpg)
+</details>
