@@ -47,7 +47,7 @@
         * "Auto Play"
         * "Set Bet"
         * "Mobile Settings"
-        * Включения \ выключения звука
+        * Включения | выключения звука
     * Меню кнопки "Set Bet":
         * "Max Bet"
         * "+" увеличения ставки
@@ -73,7 +73,8 @@
 
 Кнопки:
 
-После нажатия на любую из кнопок проигрывается звук "buttonClick" ( Sound Spec )
+После нажатия на любую из кнопок проигрывается звук "buttonClick" ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
+
 При ховере кнопок => Изображение кнопки меняется на другую версию (затемненную)
 
 1. "Spin":
@@ -140,11 +141,11 @@
     * Прерывает текущую сессию
     * Закрывает окно с игрой
 
-12. "Settings" при нажатии => открыает меню настроек ( Settings )
+12. "Settings" при нажатии => открыает меню настроек ( [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings) )
 
 13. "Fast spin" при нажатии => увеличивает скорость анимации круток колес до 0.8с (cтанартная 1.5с)
 
-14. Включение/выключение звука ( Sound Spec )
+14. Включение/выключение звука ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
 
 15. Мобильное меню кнопки "Auto play":
     * При нажатии:
@@ -158,8 +159,7 @@
 
 16. "Set Bet" при нажатии открывает меню кнопки "Set Bet"
 
-17. "Mobile Settings" при нажатии => открывает меню настроек ( Mobile Settings )
-
+17. "Mobile Settings" при нажатии => открывает меню настроек ( [Mobile Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Settings) )
 
 
 * Меню кнопки настройки:
