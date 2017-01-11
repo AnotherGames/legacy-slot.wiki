@@ -160,13 +160,3 @@
 16. "Set Bet" при нажатии открывает меню кнопки "Set Bet"
 
 17. "Mobile Settings" при нажатии => открывает меню настроек ( [Mobile Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Settings) )
-
-
-* Меню кнопки настройки:
-    * "Sounds"
-    * "Music"
-    * "Fast spins"
-    * "Hand mode"
-    * "Rules"
-    * "History"
-    * Возвращение обратно
