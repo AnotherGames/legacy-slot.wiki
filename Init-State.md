@@ -18,7 +18,7 @@
 1. Тригер звука ставится на нужную позицию в зависимости от сохраненных настроек ( [Settings Spec](https://github.com/AnotherGames/core-slot/wiki/Settings-Spec) ) ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
 2. Кнопка переключателя звука включает и выключает общий звук игры ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
 3. При нажатии на кнопку "Play":
-   * Затухание музыки
+   * Выключение музыки
    * => фулскрин:
       * Переходим если поддерживается устройством
       * Если устройство "iOS" то используем "iOSHack"
