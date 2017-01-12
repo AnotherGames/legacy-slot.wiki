@@ -1,6 +1,7 @@
 #FS State
 
 ![fsstate](http://i.imgur.com/uhzG7hQ.png)
+![fsstate](http://i.imgur.com/lYo5erX.png)
 
 ## View:
 * В начале => выход из затемнения
