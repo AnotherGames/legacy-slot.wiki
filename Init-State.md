@@ -11,7 +11,6 @@
 * Кнопка "play"
 * Анимирование движения кнопки "Play"
 * Переключатель звука
-* В конце => вход в затемнение
 
 ## Logic
 
@@ -22,5 +21,6 @@
    * => фулскрин:
       * Переходим если поддерживается устройством
       * Если устройство "iOS" то используем "iOSHack"
+   * => Затемнение
    * => [Main State](https://github.com/AnotherGames/core-slot/wiki/Main-State)
 4. (!!! Возможность перейти с помощью клавиатуры !!!) ( [Keyboard Spec](https://github.com/AnotherGames/core-slot/wiki/Keyboard) )

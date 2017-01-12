@@ -25,7 +25,7 @@
 * When entering Free Spins. При переходе во фриспины ( [FS State](https://github.com/AnotherGames/core-slot/wiki/FS-State) ).
 
 #Info
-* Rules. Открывает окно с общими правилами и информации об игре.
+* Открывает ( [Rules](https://github.com/AnotherGames/core-slot/wiki/Rules) )
 
 #Кнопка Save
 Сохраняет заданные настройки.
