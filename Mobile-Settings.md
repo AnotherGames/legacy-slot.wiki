@@ -20,6 +20,7 @@
 * Открывает ( [Rules](https://github.com/AnotherGames/core-slot/wiki/Rules) )
 
 ## History:
+* Открывает историю круток
 
 ## Return:
 * Закрывает меню настроек
