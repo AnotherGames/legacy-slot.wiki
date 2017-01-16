@@ -6,7 +6,12 @@
    * [Main State](https://github.com/AnotherGames/core-slot/wiki/Main-State)
    * [FS State](https://github.com/AnotherGames/core-slot/wiki/FS-State)
 
-## Back End Specs: 
+## Desktop
+
+   * [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard)
+   * [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
+
+## Back End: 
 
    * [API](https://github.com/AnotherGames/core-slot/wiki/Gameservice-API)
    * [Logic](https://github.com/AnotherGames/core-slot/wiki/Back-Spec)
