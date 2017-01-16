@@ -11,6 +11,8 @@
 
    * [Screen](https://github.com/AnotherGames/core-slot/wiki/Screen)
    * [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance)
+   * [Roll](https://github.com/AnotherGames/core-slot/wiki/Roll-Spec)
+   * [Win](https://github.com/AnotherGames/core-slot/wiki/Win-Spec)
    * [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec)
    * [Session Recovery](https://github.com/AnotherGames/core-slot/wiki/Session-Recovery)
    * [Rules](https://github.com/AnotherGames/core-slot/wiki/Rules)
