@@ -7,6 +7,14 @@
    * [FS State](https://github.com/AnotherGames/core-slot/wiki/FS-State)
    * [Transitions](https://github.com/AnotherGames/core-slot/wiki/Transition-Screen)
 
+## General
+
+   * [Screen](https://github.com/AnotherGames/core-slot/wiki/Screen)
+   * [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance)
+   * [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec)
+   * [Session Recovery](https://github.com/AnotherGames/core-slot/wiki/Session-Recovery)
+   * [Rules](https://github.com/AnotherGames/core-slot/wiki/Rules)
+
 ## Desktop
 
    * [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard)
