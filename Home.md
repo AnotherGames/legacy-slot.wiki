@@ -7,7 +7,7 @@
    * [FS State](https://github.com/AnotherGames/core-slot/wiki/FS-State)
    * [Transitions](https://github.com/AnotherGames/core-slot/wiki/Transition-Screen)
 
-## General
+## Game Logic
 
    * [Screen](https://github.com/AnotherGames/core-slot/wiki/Screen)
    * [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance)
