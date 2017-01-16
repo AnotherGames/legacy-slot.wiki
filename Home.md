@@ -12,6 +12,10 @@
    * [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard)
    * [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
 
+## Mobile
+
+   * [Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Settings)
+
 ## Back End: 
 
    * [API](https://github.com/AnotherGames/core-slot/wiki/Gameservice-API)
