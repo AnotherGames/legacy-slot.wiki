@@ -1,57 +1,109 @@
 # Balance
 
-## Initialize
+## Logic
+
+### Initialize
 
    * Сумма в долларах **=>** ( _coinCash_ = ScoreCents / 100 )
    * Сумма в монетах **=>**( _coinSum_ = ScoreCoins )
-   * Шкала изменения деноминации монет **=>** ( _coinSteps_ = CoinValue )
-   * Шкала изменения уровня ставки **=>** ( _betSteps_ = BetLevel )
-   * Начальное значение деноминации монет **=>** ( _coinValue_ = coinSteps[0] / 100 )
-   * Начальное значение уровня ставки **=>** ( _betValue_ = betSteps[0] )
-   * Значение ставки в монетах **=>** ( _betSum_ = betValue * numberOfLines )
-   * Значение ставки в долларах **=>** ( _betCash_ = betSum * coinValue )
+   * Шкала изменения деноминации монет **=>** ( _coinSteps_ = _CoinValue_ )
+   * Шкала изменения уровня ставки **=>** ( _betSteps_ = _BetLevel_ )
+   * Начальное значение деноминации монет **=>** ( _coinValue_ = _coinSteps_[0] / 100 )
+   * Начальное значение уровня ставки **=>** ( _betValue_ = _betSteps_[0] )
+   * Значение ставки в монетах **=>** ( _betSum_ = _betValue_ * _numberOfLines_ )
+   * Значение ставки в долларах **=>** ( _betCash_ = _betSum_ * _coinValue_ )
    * Валюта **=>** ( _currency_ = Currency )
    * Выигришь в долларах **=>** ( _winCash_ = 0.00 )
 
-## Change Bet and Coin
+### Change Bet and Coin
 
    * При именении уровня ставки ( _betValue_ ) **=>**
 
-      * **UP** => betValue = betSteps [ +1 ]
-      * **DOWN** => betValue = betSteps [ -1 ]
-      * **MAXBET** => betValue = betSteps [ **max** ]
+      * **UP** => _betValue_ = _betSteps_ [ +1 ]
+      * **DOWN** => _betValue_ = _betSteps_ [ -1 ]
+      * **MAXBET** => _betValue_ = _betSteps_ [ **max** ]
       * Ниже **min** и больше **max** быть не может
 
 
    * При именении уровня деноминации ( _coinValue_ ) **=>**
 
-      * **UP** => coinValue = coinSteps [ +1 ]
-      * **DOWN** => coinValue = coinSteps [ -1 ]
+      * **UP** => _coinValue_ = _coinSteps_ [ +1 ]
+      * **DOWN** => _coinValue_ = _coinSteps_ [ -1 ]
       * Ниже **min** и больше **max** быть не может
 
 
    * Остальные значения которые зависят от _betValue_ и _coinValue_ изменяются по формулам **=>**
 
-      * betSum = betValue \* numberOfLines
-      * betCash = betValue \* numberOfLines \* coinValue
-      * coinSum = Math.floor( coinCash / coinValue )
+      * _betSum_ = _betValue_ \* _numberOfLines_
+      * _betCash_ = _betValue_ \* _numberOfLines_ \* _coinValue_
+      * _coinSum_ = Math.floor( _coinCash_ / _coinValue_ )
 
-## Roll Start
+### Start Roll
 
    * Проверяем достаточно ли средств на крутку **=>**
-      * coinSum > betSum
+      * _coinSum_ > _betSum_
    * В начале крутки мы снимаем с баланса монет значение ставки **=>**
-      * coinSum = coinSum - betSum
+      * _coinSum_ = _coinSum_ - _betSum_
    * Также мы снимаем с долларового баланса значение ставки в деньгах **=>**
-      * coinCash = ( coinCash \* 100 - betCash \* 100 ) / 100
+      * _coinCash_ = ( _coinCash_ \* 100 - _betCash_ \* 100 ) / 100
    * И обнуляем значение выигриша **=>**
-      * winCash = 0.00
+      * _winCash_ = 0.00
 
-## Roll End
+### End Roll
 
    * В конце крутки считываем из ответа сервера значение выигриша **=>**
-      * winCash = TotalWinCents / 100
+      * _winCash_ = TotalWinCents / 100
    * А также сумму оставшихся монет **=>**
-      * coinSum = ScoreCoins
+      * _coinSum_ = ScoreCoins
    * И обнуляем значение выигриша **=>**
-      * winCash = 0.00
+      * _winCash_ = 0.00
+
+### Start of FS Bonus
+
+   * Обнуляем значение выигриша **=>**
+      * _winCash_ = 0.00
+
+### End of FS Bonus
+
+   * Обновляем баланс в соответствии с ответом сервера **=>**
+      * _coinSum_ = ScoreCoins
+      * _coinCash_ = ScoreCents / 100
+   * Обнуляем значения общего выигриша и выигриша за крутку **=>**
+      * _fsWin_ = 0
+      * _totalWin_ = 0
+
+### Start of FS Roll
+
+   * Добавляем к общему выигришу последний выигриш **=>**
+      * _totalWin_ = _totalWin_ + _fsWin_
+   * Обновляем выигрыш в деньгах **=>**
+      * _winCash_ = _totalWin_ \* _coinValue_
+   * Обнуляем значение выигрыша за крутку **=>**
+      * _fsWin_ = 0
+
+
+### End of FS Roll
+
+   * Считываем значение выигриша из ответа сервера **=>**
+      * _fsWin_ = TotalWinCoins
+   * Также считываем общий выигриш за FS **=>**
+      * _totalWin_ = TotalFSWinCoins
+   * Обновляем выигриш в деньгах **=>**
+      * Если крутка не последняя, то **=>**
+         * _winCash_ = TotalFSWinCents / 100
+      * Если крутка последняя, то добавляем еще последний выигриш **=>**
+         * _winCash_ = ( TotalFSWinCents + TotalWinCents ) / 100
+
+## View
+
+### Desktop
+
+   * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) отображается в футере со знаком валюты ( $, €, ₽, ₴ ) ( Footer )
+   * Баланс в монетах ( _coinSum_, _betSum_ ) отображается в панели управления ( Buttons )
+   * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается также в панели управления ( Buttons )
+
+### Mobile
+
+   * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) и баланс в монетах ( _coinSum_, _betSum_ ) отображаются в футере ( Footer )
+   * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается в боковой панели меню ( Mobile Settings )
+   
