@@ -1,4 +1,3 @@
-# Mobile Menu
 ## Settings
 ![settings](http://i.imgur.com/dL8ZQER.png)
 
