@@ -98,11 +98,11 @@
 
 ### Desktop
 
-   * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) отображается в футере со знаком валюты ( $, €, ₽, ₴ ) ( Footer )
-   * Баланс в монетах ( _coinSum_, _betSum_ ) отображается в панели управления ( Buttons )
-   * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается также в панели управления ( Buttons )
+   * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) отображается в футере со знаком валюты ( $, €, ₽, ₴ ) ( [Footer](https://github.com/AnotherGames/core-slot/wiki/Footer#%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C-%D0%BE%D1%82%D0%BE%D1%80%D0%B0%D0%B1%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F) )
+   * Баланс в монетах ( _coinSum_, _betSum_ ) отображается в панели управления ( [Buttons](https://github.com/AnotherGames/core-slot/wiki/Buttons#balance) )
+   * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается также в панели управления ( [Buttons](https://github.com/AnotherGames/core-slot/wiki/Buttons#balance) )
 
 ### Mobile
 
-   * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) и баланс в монетах ( _coinSum_, _betSum_ ) отображаются в футере ( Footer )
-   * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается в боковой панели меню ( Mobile Settings )
+   * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) и баланс в монетах ( _coinSum_, _betSum_ ) отображаются в футере ( [Footer](https://github.com/AnotherGames/core-slot/wiki/Mobile-Footer#%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B0) )
+   * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается в боковой панели меню ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu#setbet) )
