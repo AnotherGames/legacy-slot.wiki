@@ -42,7 +42,7 @@
 
 
 
-## Set Bet ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#change-bet-and-coin) ):
+## Set Bet ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#change-bet-and-coin--mobile-and-desktop-) ):
 ![settings](http://i.imgur.com/gojHxVF.png)
 
 1. Max Bet =>
