@@ -18,9 +18,9 @@
    * Меняет изображение (тусклое **ON** / яркое **OFF**)
 
 
-### Включение/выключение звука
+### **ON**/**OFF** звука
 
-   * Управляет общей громкостю ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
+   * Управляет общей громкостю ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
    * Меняет изображение (перечеркнутое и тусклое **OFF** / яркое **ON**)
 
 ## Область отображения баланса ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#view) )
