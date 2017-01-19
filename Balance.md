@@ -106,4 +106,3 @@
 
    * Денежный баланс ( _coinCash_, _betCash_, _winCash_ ) и баланс в монетах ( _coinSum_, _betSum_ ) отображаются в футере ( Footer )
    * Деноминация и уровень ставки ( _betValue_, _coinValue_ ) отображается в боковой панели меню ( Mobile Settings )
-   
