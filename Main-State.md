@@ -78,4 +78,4 @@
 
 ### Кнопки:
 * [Desktop buttons](https://github.com/AnotherGames/core-slot/wiki/Buttons)
-* [Mobile buttons](https://github.com/AnotherGames/core-slot/wiki/Moile-Buttons)
+* [Mobile buttons](https://github.com/AnotherGames/core-slot/wiki/Mobile-Buttons)
