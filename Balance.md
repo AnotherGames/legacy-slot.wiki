@@ -1,6 +1,6 @@
 ## Logic
 
-### Initialize [Boot State](https://github.com/AnotherGames/core-slot/wiki/Boot-State)
+### Initialize ( [Boot State](https://github.com/AnotherGames/core-slot/wiki/Boot-State) )
 
    * Сумма в долларах **=>** ( _coinCash_ = ScoreCents / 100 )
    * Сумма в монетах **=>**( _coinSum_ = ScoreCoins )
