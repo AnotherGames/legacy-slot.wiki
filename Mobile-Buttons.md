@@ -17,14 +17,14 @@
 ## Settings
 
 * Отрисовывает затемненную область
-* Открывает меню мобильных настроек ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu) )
+* Открывает меню мобильных настроек ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu#settings) )
 
 ## Auto Play
 
 * Отрисовывает затемненную область
-* Открывает меню "Auto Play" ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu) )
+* Открывает меню "Auto Play" ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu#auto-play) )
 
 ## Set Bet
 
 * Отрисовывает затемненную область
-* Открывает меню "Set Bet" ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu##SetBet) )
+* Открывает меню "Set Bet" ( [Mobile Menu](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu#setbet) )
