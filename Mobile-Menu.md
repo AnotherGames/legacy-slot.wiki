@@ -26,6 +26,7 @@
     * Закрывает меню + убирает затемнение
 
 
+
 ## Auto Play ( [Autoplay](https://github.com/AnotherGames/core-slot/wiki/Autoplay) ):
 ![settings](http://i.imgur.com/35LJTJ6.png)
 
@@ -38,6 +39,7 @@
 
 2. Кнопка 'Back' или  нажатие на затемненную область =>
     * Закрывает меню + убирает затемнение
+
 
 
 ## Set Bet ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#change-bet-and-coin) ):
