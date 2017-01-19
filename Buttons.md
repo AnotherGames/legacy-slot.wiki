@@ -50,10 +50,6 @@
 * Меняет visible кнопки "Stop" на false
 * Меняет visible кнопки "Spin" на true
 
-## Info
-
-* Открывает [Rules](https://github.com/AnotherGames/core-slot/wiki/Rules)
-
 ## Balance
 
 * Max Bet =>
@@ -65,3 +61,6 @@
 * Coin Value "+ / -" изменение деноминации монет =>
     * Изменяет стоимость монеты на один уровень ( **max** 1.00 / **min** 0.01 )
 
+## Info
+
+* Открывает [Rules](https://github.com/AnotherGames/core-slot/wiki/Rules)
