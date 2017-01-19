@@ -1,4 +1,4 @@
-## Область отображения баланса
+## Область отображения баланса ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance) )
 
 * Верхняя панель:
    * "Coins" количество монет
