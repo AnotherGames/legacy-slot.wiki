@@ -1,12 +1,12 @@
 # Buttons
 
-При нажатии на любую из кнопок проигрывается звук "buttonClick" ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
+При нажатии на любую из кнопок проигрывается звук "buttonClick" ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
 
 Все кнопки срабатывают при нажатии
 
 ## Spin
 
-* Проигрывается звук крутки колес ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
+* Проигрывается звук крутки колес ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
 * Проверяется достаточно ли средств для крутки при текущей ставке (выкидывает попап если недостаточно).
 * Блокирует кнопки "Auto Play", "Settings" (убирает возможность нажатия на них)
 * Кнопки  "Auto Play", "Settings", "Set Bet" становятся затемненными
