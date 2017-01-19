@@ -23,11 +23,13 @@
    * [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard)
    * [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
    * [Buttons](https://github.com/AnotherGames/core-slot/wiki/Buttons)
+   * [Footer](https://github.com/AnotherGames/core-slot/wiki/Footer)
 
 ## Mobile
 
    * [Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Settings)
    * [Buttons](https://github.com/AnotherGames/core-slot/wiki/Mobile-Buttons)
+   * [Footer](https://github.com/AnotherGames/core-slot/wiki/Mobile-Footer)
 
 ## Back End: 
 
