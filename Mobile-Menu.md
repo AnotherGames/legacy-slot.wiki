@@ -24,6 +24,7 @@
 7. "Return" или затемненная область:
     * Закрывает меню
 
+
 ## Auto Play:
 ![settings](http://i.imgur.com/35LJTJ6.png)
 
@@ -36,6 +37,7 @@
 
 2. "Return" или затемненнуя область:
     * Закрывает меню
+
 
 ## SetBet:
 ![settings](http://i.imgur.com/gojHxVF.png)
