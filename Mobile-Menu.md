@@ -26,7 +26,7 @@
     * Закрывает меню + убирает затемнение
 
 
-## Auto Play:
+## Auto Play ( [Autoplay](https://github.com/AnotherGames/core-slot/wiki/Autoplay) ):
 ![settings](http://i.imgur.com/35LJTJ6.png)
 
 1. Кнопки для начала автоплея =>
@@ -40,7 +40,7 @@
     * Закрывает меню + убирает затемнение
 
 
-## SetBet:
+## Set Bet ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#change-bet-and-coin) ):
 ![settings](http://i.imgur.com/gojHxVF.png)
 
 1. Max Bet =>
