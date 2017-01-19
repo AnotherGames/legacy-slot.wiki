@@ -1,4 +1,3 @@
-# Main State
 ![mainstate](http://i.imgur.com/4Uae7vi.png)
 ![mainstate](http://i.imgur.com/dNtUazk.png)
 
