@@ -1,10 +1,3 @@
-### Home
-
-   * Прерывает текущую сессию
-   * Закрывает окно с игрой
-   * При нажатии проигрывается звук "buttonClick" ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
-
-
 ## Область отображения баланса
 
 * Верхняя панель:
@@ -15,5 +8,11 @@
    * "Cash" количество денег в валюте
    * "Bet" текущая ставка в валюте
    * "Win" последний выигрыш в валюте
+   * Текущее время в нижнем правом углу
+   * Кнопка "Home" в нижнем левом углу
 
-* Текущее время в нижнем правом углу
+## Home
+
+   * Прерывает текущую сессию
+   * Закрывает окно с игрой
+   * При нажатии проигрывается звук "buttonClick" ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
