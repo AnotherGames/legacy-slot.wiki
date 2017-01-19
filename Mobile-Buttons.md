@@ -1,8 +1,6 @@
 # Buttons
 
-При нажатии на любую из кнопок проигрывается звук "buttonClick" ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
-
-Все кнопки срабатывают при нажатии
+* При нажатии на любую из кнопок проигрывается звук "buttonClick" ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
 
 ## Spin
 
