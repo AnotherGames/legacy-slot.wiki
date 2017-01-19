@@ -22,10 +22,12 @@
 
    * [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard)
    * [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
+   * [Buttons](https://github.com/AnotherGames/core-slot/wiki/Buttons)
 
 ## Mobile
 
    * [Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Settings)
+   * [Buttons](https://github.com/AnotherGames/core-slot/wiki/Mobile-Buttons)
 
 ## Back End: 
 
