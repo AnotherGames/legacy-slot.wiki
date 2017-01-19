@@ -1,5 +1,3 @@
-# Balance
-
 ## Logic
 
 ### Initialize
