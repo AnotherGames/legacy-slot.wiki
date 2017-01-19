@@ -6,7 +6,7 @@
    * => Desktop => **FullHD**
    * Игра масштабируется в соответствии с размером экрана ( [Screen Spec](https://github.com/AnotherGames/core-slot/wiki/Screen) ) 
 
-2. Отправляем запрос инициализации ( **_Initialise_** )
+2. Отправляем запрос инициализации ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#initialize) )
    * => initData ( **OK** )
 
        1. Загрузка картинок для прелоадера ( [Assets Names Spec](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
