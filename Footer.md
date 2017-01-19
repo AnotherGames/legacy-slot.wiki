@@ -1,24 +1,25 @@
-## Кнопки
+* При нажатии на любую из кнопок проигрывается звук "buttonClick" ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
+* При hover кнопок => Изображение кнопки меняется на hover версию (кроме кнопок Fast Spin и ON/OFF звука)
 
-   * При нажатии на любую из кнопок проигрывается звук "buttonClick" ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
-   * При hover кнопок => Изображение кнопки меняется на hover версию (кроме кнопок Fast Spin и ON/OFF звука)
+## Панель управления
 
-### Home
+* ### Settings
+
+   * Открывает меню настроек [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
+
+* ### Home
 
    * Прерывает текущую сессию
    * Закрывает окно с игрой
 
-### Settings
 
-   * Открывает меню настроек [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
-
-### Fast spin
+* ### Fast spin
 
    * Увеличивает скорость круток колес (cтандартная 1500мс => 800мс)
    * Меняет изображение (тусклое **ON** / яркое **OFF**)
 
 
-### **ON**/**OFF** звука
+* ### **ON**/**OFF** звука
 
    * Управляет общей громкостю ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
    * Меняет изображение (перечеркнутое и тусклое **OFF** / яркое **ON**)
