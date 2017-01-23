@@ -25,7 +25,7 @@
 - [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard)
 - [Settings](https://github.com/AnotherGames/core-slot/wiki/Settings)
 - [Buttons](https://github.com/AnotherGames/core-slot/wiki/Buttons)
-- [Footer](<https:>     </https:>//github.com/AnotherGames/core-slot/wiki/Footer)
+- [Footer](https://github.com/AnotherGames/core-slot/wiki/Footer)
 
 ## Mobile
 
