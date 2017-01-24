@@ -1,5 +1,3 @@
-# Preload State
-
 ![Preload](http://i.imgur.com/L81A5rS.png)
 
 ## View

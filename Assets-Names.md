@@ -1,5 +1,3 @@
-# Assets Names
-
 ## Audio:
    
 * initBG - ( audio/initBG.mp3 )
