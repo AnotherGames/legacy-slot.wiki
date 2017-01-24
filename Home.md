@@ -29,7 +29,7 @@
 
 ## Mobile
 
-- [Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Settings)
+- [Settings](https://github.com/AnotherGames/core-slot/wiki/Mobile-Menu)
 - [Buttons](https://github.com/AnotherGames/core-slot/wiki/Mobile-Buttons)
 - [Footer](https://github.com/AnotherGames/core-slot/wiki/Mobile-Footer)
 
