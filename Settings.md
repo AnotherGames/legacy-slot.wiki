@@ -1,4 +1,3 @@
-# Settings
 ![settings](https://pp.vk.me/c836529/v836529706/19334/cAU1c1AFLao.jpg)
 
 Управление четырьма разновидностями настроек: Audio, Options, Stop Autoplay, Info.
