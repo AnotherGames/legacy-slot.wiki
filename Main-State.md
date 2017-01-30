@@ -4,7 +4,7 @@
 ## View:
 * Фоновая картинка
 * Игровая машина:
-    * Фоновая игровой машины
+    * Фоно игровой машины
     * Рамка
 * Элементы колес, обрезанные маской по границе игровой машины
 * Цифровые значения выигрышных линий ( _lineNumbers_ )
@@ -59,8 +59,6 @@
    * Цифровые значения выиграшных линий с левой стороны
    * Цифровые значения выиграшных линий с правой стороны
    * Панель игровой машины (мобильная или десктопная)
-   * Множитель
-   * Количество оставшихся круток
    * Футер ( [Mobile Footer](https://github.com/AnotherGames/core-slot/wiki/Mobile-Footer) ) или ( [Desktop Footer](https://github.com/AnotherGames/core-slot/wiki/Footer) )
 * Инициализируется ( [Roll](https://github.com/AnotherGames/core-slot/wiki/Roll) )
 * Инициализируется ( [Keyboard](https://github.com/AnotherGames/core-slot/wiki/Keyboard) )
