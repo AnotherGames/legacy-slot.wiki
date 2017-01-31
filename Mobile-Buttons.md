@@ -4,7 +4,7 @@
 
 * Проигрывается звук крутки колес ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
 * Проверяется достаточно ли средств для крутки при текущей ставке (выкидывает попап если недостаточно).
-* Блокирует кнопки "Auto Play", "Settings" (убирает возможность нажатия на них)
+* Блокирует кнопки "Auto Play", "Settings", "Set Bet" (убирает возможность нажатия на них)
 * Кнопки  "Auto Play", "Settings", "Set Bet" становятся затемненными
 * Отсылается запрос "Roll"
 * Проигрывается анимация крутки колес ( в конце анимации разблокирует кнопки)
