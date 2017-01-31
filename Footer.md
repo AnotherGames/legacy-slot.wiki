@@ -24,6 +24,12 @@
    * Управляет общей громкостю ( [Sound](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) )
    * Меняет изображение (перечеркнутое и тусклое **OFF** / яркое **ON**)
 
+* ### Fullscreen
+
+   * Управляет фуллскрином ( [Screen](https://github.com/AnotherGames/core-slot/wiki/Screen) )
+   * Меняет изображение (квадрат **OFF** / крест **ON**)
+   * Если в фуллскрин зашли через F11 то кнопка с него не выйдет. Выйти можно только нажав еще раз F11, это особенности браузера.
+
 ## Область отображения баланса ( [Balance](https://github.com/AnotherGames/core-slot/wiki/Balance#view) )
 
    * "Cash" количество денег в валюте
