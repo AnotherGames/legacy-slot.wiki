@@ -8,7 +8,6 @@
 
 ## Spin
 
-* Проигрывается звук крутки колес ( [Sound Spec](https://github.com/AnotherGames/core-slot/wiki/Sound-Spec) ) ( [Assets Names](https://github.com/AnotherGames/core-slot/wiki/Assets-Names) )
 * Проверяется достаточно ли средств для крутки при текущей ставке (выкидывает попап если недостаточно).
 * Блокирует кнопки "Max Bet", "Auto Play", "Info", "+", "-", "Home", "Settings", "Fast Spin" (убирает возможность нажатия на них)
 * Кнопки "Max Bet", "Auto Play", "Info", "+", "-" становятся прозрачными на 50%
